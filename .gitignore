@@ -1,0 +1,10 @@
+/vendor/
+/.idea/
+.env
+.DS_Store
+.phpunit.cache
+info
+php-parse
+phpunit
+test.php
+live-test.php

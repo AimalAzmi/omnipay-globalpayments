@@ -1,0 +1,5 @@
+{
+  "error_code": "INVALID_REQUEST_DATA",
+  "detailed_error_code": "40087",
+  "detailed_error_description": "You may only refund up to 100% of the original amount "
+}

@@ -1,0 +1,51 @@
+{
+  "token": "r1SzGAx2K9z5FNiMHkrapfRh8BC8",
+  "type": "Bearer",
+  "app_id": "TESTAPPID0000000000000000000000000",
+  "app_name": "hapi sandbox",
+  "time_created": "2026-12-01T10:00:00.000Z",
+  "seconds_to_expire": 3600,
+  "email": "dev@example.com",
+  "scope": {
+    "merchant_id": "MER_7e3e2c7df34f42819b3edee31022ee3f",
+    "merchant_name": "Sandbox_merchant_3",
+    "accounts": [
+      {
+        "id": "TRA_4438485a0a804d7987c7736ae842934f",
+        "name": "transaction_processing_hpp",
+        "permissions": [
+          "TRN_POST_Authorize"
+        ]
+      },
+      {
+        "id": "TRA_73e1b3402f25415ba853e2b6ca6af748",
+        "name": "transaction_processing_dcc",
+        "permissions": [
+          "TRN_POST_Authorize"
+        ]
+      },
+      {
+        "id": "TRA_c9967ad7d8ec4b46b6dd44a61cde9a91",
+        "name": "transaction_processing",
+        "permissions": [
+          "TRN_POST_Authorize",
+          "TRN_POST_Refund"
+        ]
+      },
+      {
+        "id": "TKA_eba30a1b5c4a468d90ceeef2ffff7f5e",
+        "name": "tokenization",
+        "permissions": [
+          "PMT_POST_Create"
+        ]
+      },
+      {
+        "id": "DIA_882c832d5f1a4bff9b8b2ed5f2c6c6e1",
+        "name": "dispute_management",
+        "permissions": [
+          "DIS_GET_List"
+        ]
+      }
+    ]
+  }
+}

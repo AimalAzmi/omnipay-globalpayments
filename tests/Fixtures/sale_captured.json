@@ -1,0 +1,43 @@
+{
+  "id": "TRN_Cean1DAySpbCi5NiFvCZBbnvqW2IQX_00123456",
+  "time_created": "2026-12-01T10:00:01.866Z",
+  "type": "SALE",
+  "status": "CAPTURED",
+  "channel": "CNP",
+  "capture_mode": "AUTO",
+  "amount": "1999",
+  "currency": "CAD",
+  "country": "CA",
+  "merchant_id": "MER_7e3e2c7df34f42819b3edee31022ee3f",
+  "merchant_name": "Sandbox_merchant_3",
+  "account_id": "TRA_c9967ad7d8ec4b46b6dd44a61cde9a91",
+  "account_name": "transaction_processing",
+  "reference": "00123456",
+  "payment_method": {
+    "result": "00",
+    "message": "[ test system ] AUTHORISED",
+    "entry_mode": "MOTO",
+    "name": "John Smith",
+    "card": {
+      "brand": "VISA",
+      "masked_number_last4": "XXXXXXXXXXXX5262",
+      "authcode": "12345",
+      "brand_reference": "0f6o3oGqQ5YI2NqC",
+      "brand_time_created": "",
+      "cvv_result": "MATCHED",
+      "avs_address_result": "MATCHED",
+      "avs_postal_code_result": "MATCHED",
+      "avs_action": "",
+      "provider": { "result": "00", "cvv_result": "M", "avs_address_result": "M", "avs_postal_code_result": "M" }
+    }
+  },
+  "batch_id": "BAT_1429806",
+  "action": {
+    "id": "ACT_Cean1DAySpbCi5NiFvCZBbnvqW2IQX",
+    "type": "AUTHORIZE",
+    "time_created": "2026-12-01T10:00:01.866Z",
+    "result_code": "SUCCESS",
+    "app_id": "TESTAPPID0000000000000000000000000",
+    "app_name": "hapi sandbox"
+  }
+}

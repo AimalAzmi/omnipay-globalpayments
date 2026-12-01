@@ -1,0 +1,5 @@
+{
+  "error_code": "INVALID_REQUEST_DATA",
+  "detailed_error_code": "40085",
+  "detailed_error_description": "Security Code/CVV2/CVC must be 3 digits"
+}

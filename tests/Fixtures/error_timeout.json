@@ -1,0 +1,5 @@
+{
+  "error_code": "TIMEOUT_DOWNSTREAM",
+  "detailed_error_code": "50008",
+  "detailed_error_description": "Timeout while communicating with the downstream provider"
+}

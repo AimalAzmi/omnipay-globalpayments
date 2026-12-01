@@ -1,0 +1,5 @@
+{
+  "error_code": "ACTION_NOT_AUTHORIZED",
+  "detailed_error_code": "40004",
+  "detailed_error_description": "Credentials not recognized to create access token."
+}

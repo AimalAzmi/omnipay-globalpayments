@@ -1,0 +1,5 @@
+{
+  "error_code": "NOT_AUTHENTICATED",
+  "detailed_error_code": "40002",
+  "detailed_error_description": "Access token expired"
+}

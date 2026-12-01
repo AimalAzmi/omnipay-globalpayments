@@ -1,0 +1,30 @@
+{
+  "id": "TRN_aUZq8cKq57ur5RyiI9PQwQJheFxVXI_00123457",
+  "time_created": "2026-12-01T10:00:02.100Z",
+  "type": "SALE",
+  "status": "DECLINED",
+  "channel": "CNP",
+  "capture_mode": "AUTO",
+  "amount": "",
+  "currency": "",
+  "country": "CA",
+  "account_name": "transaction_processing",
+  "reference": "00123457",
+  "payment_method": {
+    "result": "101",
+    "message": "[ test system ] DECLINED",
+    "entry_mode": "MOTO",
+    "card": {
+      "brand": "VISA",
+      "masked_number_last4": "XXXXXXXXXXXX1154",
+      "authcode": "",
+      "brand_reference": "",
+      "cvv_result": "NOT_CHECKED",
+      "avs_address_result": "NOT_CHECKED",
+      "avs_postal_code_result": "NOT_CHECKED",
+      "provider": { "result": "101" }
+    }
+  },
+  "batch_id": "",
+  "action": { "id": "ACT_aUZq8cKq57ur5RyiI9PQwQJheFxVXI", "type": "AUTHORIZE", "result_code": "DECLINED" }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "TRN_Cean1DAySpbCi5NiFvCZBbnvqW2IQX_00123456",
+  "time_created": "2026-12-01T10:06:00.000Z",
+  "type": "SALE",
+  "status": "REVERSED",
+  "channel": "CNP",
+  "capture_mode": "AUTO",
+  "amount": "1999",
+  "currency": "CAD",
+  "country": "CA",
+  "account_name": "transaction_processing",
+  "reference": "00123456",
+  "payment_method": { "result": "00", "message": "[ test system ] AUTHORISED", "entry_mode": "MOTO" },
+  "action": { "id": "ACT_REV1", "type": "REVERSE", "result_code": "SUCCESS" }
+}
